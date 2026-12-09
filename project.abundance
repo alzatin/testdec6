@@ -7,16 +7,18 @@
   "ioValues": [
     {
       "name": "Length",
-      "ioValue": 80
+      "ioValue": 90,
+      "currentEquation": "90"
     },
     {
       "name": "Thickness",
-      "ioValue": 10,
-      "currentEquation": "10"
+      "ioValue": 7,
+      "currentEquation": "7"
     },
     {
       "name": "Height",
-      "ioValue": 30
+      "ioValue": 30,
+      "currentEquation": "30"
     }
   ],
   "topLevel": true,
@@ -42,11 +44,11 @@
       "ioValues": [
         {
           "name": "Length",
-          "ioValue": 80
+          "ioValue": 90
         },
         {
           "name": "Thickness",
-          "ioValue": 10
+          "ioValue": 7
         },
         {
           "name": "Height",
@@ -102,12 +104,12 @@
           "ioValues": [
             {
               "name": "x length",
-              "ioValue": 80,
+              "ioValue": 90,
               "currentEquation": "Length"
             },
             {
               "name": "y length",
-              "ioValue": 10,
+              "ioValue": 7,
               "currentEquation": "Thickness"
             }
           ]
@@ -138,11 +140,11 @@
           "ioValues": [
             {
               "name": "Length",
-              "ioValue": 80
+              "ioValue": 90
             },
             {
               "name": "Thickness",
-              "ioValue": 10
+              "ioValue": 7
             },
             {
               "name": "Height",
@@ -198,7 +200,7 @@
               "ioValues": [
                 {
                   "name": "x length",
-                  "ioValue": 100,
+                  "ioValue": 110,
                   "currentEquation": "Length + 20"
                 },
                 {
@@ -295,7 +297,7 @@
                 },
                 {
                   "name": "zDist",
-                  "ioValue": 47.213204000000005,
+                  "ioValue": 48.713204000000005,
                   "currentEquation": "Height - Thickness / 2 + 1 + Height * 0.7071068"
                 }
               ]
@@ -399,11 +401,11 @@
         },
         {
           "name": "Length",
-          "ioValue": 80
+          "ioValue": 90
         },
         {
           "name": "Thickness",
-          "ioValue": 10
+          "ioValue": 7
         },
         {
           "name": "Height",
@@ -706,17 +708,17 @@
             },
             {
               "name": "xDist",
-              "ioValue": -25,
+              "ioValue": -30,
               "currentEquation": "-(Length / 2 - 15)"
             },
             {
               "name": "yDist",
-              "ioValue": 5,
+              "ioValue": 3.5,
               "currentEquation": "Thickness / 2"
             },
             {
               "name": "zDist",
-              "ioValue": 10,
+              "ioValue": 11.5,
               "currentEquation": "(Height - Thickness) / 2"
             }
           ]
@@ -733,17 +735,17 @@
             },
             {
               "name": "xDist",
-              "ioValue": 25,
+              "ioValue": 30,
               "currentEquation": "Length / 2 - 15"
             },
             {
               "name": "yDist",
-              "ioValue": 5,
+              "ioValue": 3.5,
               "currentEquation": "Thickness / 2"
             },
             {
               "name": "zDist",
-              "ioValue": 10,
+              "ioValue": 11.5,
               "currentEquation": "(Height - Thickness) / 2"
             }
           ]
@@ -834,7 +836,7 @@
         },
         {
           "name": "Thickness",
-          "ioValue": 10
+          "ioValue": 7
         },
         {
           "name": "Height",
@@ -926,7 +928,7 @@
             },
             {
               "name": "zDist",
-              "ioValue": 52,
+              "ioValue": 55,
               "currentEquation": "2 * Height - Thickness + 2"
             }
           ]
@@ -980,8 +982,8 @@
     },
     {
       "atomType": "Assembly",
-      "x": 0.8,
-      "y": 0.5,
+      "x": 0.8074,
+      "y": 0.3185,
       "uniqueID": "id-2447",
       "ioValues": [
         {
@@ -1001,6 +1003,74 @@
           "ioValue": "__GEOMETRY_INPUT__"
         }
       ]
+    },
+    {
+      "atomType": "Export",
+      "x": 0.8662,
+      "y": 0.619,
+      "uniqueID": "id-2453",
+      "ioValues": [
+        {
+          "name": "geometry",
+          "ioValue": "__GEOMETRY_INPUT__"
+        },
+        {
+          "name": "File Type",
+          "ioValue": "STEP",
+          "currentEquation": "STEP"
+        },
+        {
+          "name": "Resolution (dpi)",
+          "ioValue": 96
+        },
+        {
+          "name": "STL Tolerance",
+          "ioValue": 0.05
+        },
+        {
+          "name": "Part Name",
+          "ioValue": "bottom",
+          "currentEquation": "bottom"
+        }
+      ],
+      "type": null,
+      "resolution": 96,
+      "importIndex": 0,
+      "partName": "bottom"
+    },
+    {
+      "atomType": "Export",
+      "x": 0.7689,
+      "y": 0.7411,
+      "uniqueID": "id-2459",
+      "ioValues": [
+        {
+          "name": "geometry",
+          "ioValue": "__GEOMETRY_INPUT__"
+        },
+        {
+          "name": "File Type",
+          "ioValue": "STEP",
+          "currentEquation": "STEP"
+        },
+        {
+          "name": "Resolution (dpi)",
+          "ioValue": 96
+        },
+        {
+          "name": "STL Tolerance",
+          "ioValue": 0.05
+        },
+        {
+          "name": "Part Name",
+          "ioValue": "top",
+          "currentEquation": "top"
+        }
+      ],
+      "type": null,
+      "resolution": 96,
+      "importIndex": 0,
+      "partName": "top"
     }
   ],
   "allConnectors": [
@@ -1020,9 +1090,19 @@
       "ap2ID": "id-2447"
     },
     {
+      "ap2Name": "geometry",
+      "ap1ID": "id-2300",
+      "ap2ID": "id-2453"
+    },
+    {
       "ap2Name": "Shape2",
       "ap1ID": "id-2413",
       "ap2ID": "id-2447"
+    },
+    {
+      "ap2Name": "geometry",
+      "ap1ID": "id-2413",
+      "ap2ID": "id-2459"
     },
     {
       "ap2Name": "Length",
